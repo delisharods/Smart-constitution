@@ -1,0 +1,968 @@
+[
+ {
+  "question": "What is the Constitution of India?",
+  "options": [
+   "A story book",
+   "The rule book for our country",
+   "A math book",
+   "A recipe book"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "The Constitution is like a big rule book!",
+  "audience": "child"
+ },
+ {
+  "question": "The promise that starts with 'We, the People of India' is called:",
+  "options": [
+   "The Story",
+   "The Preamble",
+   "The Song",
+   "The Game"
+  ],
+  "correct": 1,
+  "category": "Preamble",
+  "difficulty": "easy",
+  "explanation": "The Preamble is our special promise!",
+  "audience": "child"
+ },
+ {
+  "question": "Every child has the right to go to school. This is called:",
+  "options": [
+   "Right to play",
+   "Right to education",
+   "Right to food",
+   "Right to sleep"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "easy",
+  "explanation": "Article 21A says every child can go to school for free!",
+  "audience": "child"
+ },
+ {
+  "question": "Children under 14 years should NOT work in:",
+  "options": [
+   "School projects",
+   "Art class",
+   "Dangerous factories",
+   "Sports"
+  ],
+  "correct": 2,
+  "category": "Fundamental Rights",
+  "difficulty": "easy",
+  "explanation": "Article 24 protects children from dangerous work.",
+  "audience": "child"
+ },
+ {
+  "question": "What does 'Everyone is equal' mean?",
+  "options": [
+   "Only rich people matter",
+   "All people should be treated fairly",
+   "Only adults matter",
+   "Only boys matter"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "easy",
+  "explanation": "Everyone deserves to be treated with kindness!",
+  "audience": "child"
+ },
+ {
+  "question": "India has people with different languages and religions. This is called:",
+  "options": [
+   "Problems",
+   "Unity in Diversity",
+   "Confusion",
+   "Trouble"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "Unity in Diversity means we are different but live together!",
+  "audience": "child"
+ },
+ {
+  "question": "The Preamble of the Indian Constitution begins with which words?",
+  "options": [
+   "We, the Government of India",
+   "We, the People of India",
+   "We, the Leaders of India",
+   "We, the States of India"
+  ],
+  "correct": 1,
+  "category": "Preamble",
+  "difficulty": "medium",
+  "explanation": "The Preamble begins with 'We, the People of India'.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which words were added to the Preamble by the 42nd Amendment in 1976?",
+  "options": [
+   "Democratic and Republic",
+   "Socialist and Secular",
+   "Sovereign and Democratic",
+   "Justice and Liberty"
+  ],
+  "correct": 1,
+  "category": "Amendments",
+  "difficulty": "medium",
+  "explanation": "The 42nd Amendment added 'Socialist' and 'Secular'.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which article guarantees the Right to Equality?",
+  "options": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 32"
+  ],
+  "correct": 0,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Article 14 ensures equality before law.",
+  "audience": "teen"
+ },
+ {
+  "question": "How many fundamental rights are currently guaranteed by the Constitution?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "There are 6 fundamental rights.",
+  "audience": "teen"
+ },
+ {
+  "question": "Article 21 protects the right to:",
+  "options": [
+   "Education only",
+   "Life and Personal Liberty",
+   "Property",
+   "Work"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Article 21 protects life and personal liberty.",
+  "audience": "teen"
+ },
+ {
+  "question": "Dr. B.R. Ambedkar called which article the 'heart and soul' of the Constitution?",
+  "options": [
+   "Article 14",
+   "Article 21",
+   "Article 32",
+   "Article 356"
+  ],
+  "correct": 2,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Article 32 allows citizens to approach courts directly.",
+  "audience": "teen"
+ },
+ {
+  "question": "The Union List contains how many subjects?",
+  "options": [
+   "66",
+   "99",
+   "52",
+   "89"
+  ],
+  "correct": 1,
+  "category": "Parliament",
+  "difficulty": "medium",
+  "explanation": "The Union List has 99 subjects.",
+  "audience": "teen"
+ },
+ {
+  "question": "The writ that means 'to have the body' is:",
+  "options": [
+   "Mandamus",
+   "Certiorari",
+   "Habeas Corpus",
+   "Quo-Warranto"
+  ],
+  "correct": 2,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Habeas Corpus protects against illegal detention.",
+  "audience": "teen"
+ },
+ {
+  "question": "Fundamental Duties were added by which amendment?",
+  "options": [
+   "42nd Amendment",
+   "44th Amendment",
+   "73rd Amendment",
+   "86th Amendment"
+  ],
+  "correct": 0,
+  "category": "Amendments",
+  "difficulty": "medium",
+  "explanation": "The 42nd Amendment (1976) added Fundamental Duties.",
+  "audience": "teen"
+ },
+ {
+  "question": "The Constitution came into effect on:",
+  "options": [
+   "August 15, 1947",
+   "January 26, 1950",
+   "November 26, 1949",
+   "December 31, 1949"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "medium",
+  "explanation": "The Constitution came into effect on January 26, 1950.",
+  "audience": "teen"
+ },
+ {
+  "question": "The Basic Structure Doctrine was established in which landmark case?",
+  "options": [
+   "Golaknath v. State of Punjab",
+   "Kesavananda Bharati v. State of Kerala",
+   "Minerva Mills v. Union of India",
+   "Maneka Gandhi v. Union of India"
+  ],
+  "correct": 1,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "Kesavananda Bharati (1973) established the basic structure doctrine.",
+  "audience": "adult"
+ },
+ {
+  "question": "In which case did the Supreme Court expand Article 21 to include due process?",
+  "options": [
+   "A.K. Gopalan case",
+   "Maneka Gandhi case",
+   "Minerva Mills case",
+   "Kesavananda Bharati case"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "hard",
+  "explanation": "Maneka Gandhi v. Union of India (1978) expanded Article 21.",
+  "audience": "adult"
+ },
+ {
+  "question": "Right to Privacy was declared a fundamental right in which case?",
+  "options": [
+   "Maneka Gandhi case",
+   "Vishaka case",
+   "Justice K.S. Puttaswamy case",
+   "Shreya Singhal case"
+  ],
+  "correct": 2,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "Justice K.S. Puttaswamy v. Union of India (2017) declared Right to Privacy a fundamental right.",
+  "audience": "adult"
+ },
+ {
+  "question": "Which amendment is known as the 'Mini Constitution'?",
+  "options": [
+   "44th Amendment",
+   "42nd Amendment",
+   "73rd Amendment",
+   "101st Amendment"
+  ],
+  "correct": 1,
+  "category": "Amendments",
+  "difficulty": "hard",
+  "explanation": "The 42nd Amendment (1976) made extensive changes.",
+  "audience": "adult"
+ },
+ {
+  "question": "Article 356 (President's Rule) can be imposed for a maximum period of:",
+  "options": [
+   "6 months",
+   "1 year",
+   "3 years",
+   "Indefinitely"
+  ],
+  "correct": 2,
+  "category": "Emergency",
+  "difficulty": "hard",
+  "explanation": "President's Rule can be imposed for 3 years maximum.",
+  "audience": "adult"
+ },
+ {
+  "question": "What do we call the person who leads our country as the head of government?",
+  "options": [
+   "President",
+   "Prime Minister",
+   "Governor",
+   "Mayor"
+  ],
+  "correct": 1,
+  "category": "Parliament",
+  "difficulty": "easy",
+  "explanation": "The Prime Minister is the leader of our government who makes important decisions for our country!",
+  "audience": "child"
+ },
+ {
+  "question": "How many colors are in the Indian flag?",
+  "options": [
+   "Two",
+   "Three",
+   "Four",
+   "Five"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "Our flag has saffron (orange), white, green, and the blue Ashoka Chakra - that's four colors!",
+  "audience": "child"
+ },
+ {
+  "question": "Which animal is in the middle of our national emblem?",
+  "options": [
+   "Tiger",
+   "Lion",
+   "Elephant",
+   "Peacock"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "The Lion Capital from Sarnath forms our national emblem with four lions standing back-to-back!",
+  "audience": "child"
+ },
+ {
+  "question": "The right to go to school for free until age 14 is called:",
+  "options": [
+   "Right to Play",
+   "Right to Education",
+   "Right to Food",
+   "Right to Sleep"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "easy",
+  "explanation": "The Right to Education means every child gets to learn and go to school until they're 14!",
+  "audience": "child"
+ },
+ {
+  "question": "What do we call the group of people we elect to make laws for our country?",
+  "options": [
+   "Supreme Court",
+   "Parliament",
+   "Police",
+   "School Board"
+  ],
+  "correct": 1,
+  "category": "Parliament",
+  "difficulty": "easy",
+  "explanation": "Parliament is where elected representatives make laws to help run our country!",
+  "audience": "child"
+ },
+ {
+  "question": "Which day do we celebrate as Republic Day?",
+  "options": [
+   "August 15",
+   "January 26",
+   "October 2",
+   "November 14"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "On January 26, 1950, our Constitution came into effect, making India a republic!",
+  "audience": "child"
+ },
+ {
+  "question": "Which of these is NOT a Fundamental Right?",
+  "options": [
+   "Right to Equality",
+   "Right to Freedom",
+   "Right to Privacy",
+   "Right to Property"
+  ],
+  "correct": 3,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Right to Property was removed as a Fundamental Right by the 44th Amendment in 1978.",
+  "audience": "teen"
+ },
+ {
+  "question": "What is the maximum strength (number of members) of the Lok Sabha?",
+  "options": [
+   "500",
+   "543",
+   "552",
+   "600"
+  ],
+  "correct": 2,
+  "category": "Parliament",
+  "difficulty": "medium",
+  "explanation": "The maximum strength of the Lok Sabha is 552, with 530 members representing states, 20 representing Union Territories, and 2 Anglo-Indians nominated by the President.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which constitutional amendment reduced the voting age from 21 to 18?",
+  "options": [
+   "42nd Amendment",
+   "61st Amendment",
+   "73rd Amendment",
+   "86th Amendment"
+  ],
+  "correct": 1,
+  "category": "Amendments",
+  "difficulty": "medium",
+  "explanation": "The 61st Amendment Act, 1988 reduced the voting age from 21 to 18 years.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which of these is NOT a Directive Principle of State Policy?",
+  "options": [
+   "Uniform Civil Code",
+   "Equal pay for equal work",
+   "Protection of monuments",
+   "Right to constitutional remedies"
+  ],
+  "correct": 3,
+  "category": "DPSP",
+  "difficulty": "medium",
+  "explanation": "Right to constitutional remedies is a Fundamental Right under Article 32, not a Directive Principle.",
+  "audience": "teen"
+ },
+ {
+  "question": "The idea of a 'Welfare State' is embodied in which part of the Indian Constitution?",
+  "options": [
+   "Fundamental Rights",
+   "Directive Principles of State Policy",
+   "Preamble",
+   "Fundamental Duties"
+  ],
+  "correct": 1,
+  "category": "DPSP",
+  "difficulty": "medium",
+  "explanation": "The Directive Principles of State Policy contain principles for creating a welfare state with social and economic justice.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which amendment added Fundamental Duties to the Indian Constitution?",
+  "options": [
+   "42nd Amendment",
+   "44th Amendment",
+   "73rd Amendment",
+   "86th Amendment"
+  ],
+  "correct": 0,
+  "category": "Amendments",
+  "difficulty": "medium",
+  "explanation": "The 42nd Amendment in 1976 added Fundamental Duties under Article 51A.",
+  "audience": "teen"
+ },
+ {
+  "question": "In the case of I.R. Coelho v. State of Tamil Nadu (2007), the Supreme Court held that:",
+  "options": [
+   "Article 21 includes right to privacy",
+   "Laws in the Ninth Schedule are subject to judicial review",
+   "Sedition law is unconstitutional",
+   "Preamble is not part of the Constitution"
+  ],
+  "correct": 1,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "The court ruled that laws placed in the Ninth Schedule after April 24, 1973 are subject to judicial review if they violate fundamental rights or the basic structure.",
+  "audience": "adult"
+ },
+ {
+  "question": "Which Article of the Constitution empowers the President to consult the Supreme Court on questions of law or fact?",
+  "options": [
+   "Article 72",
+   "Article 123",
+   "Article 143",
+   "Article 356"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "hard",
+  "explanation": "Article 143 empowers the President to consult the Supreme Court for its advisory opinion on questions of law or fact.",
+  "audience": "adult"
+ },
+ {
+  "question": "The 'doctrine of eclipse' in constitutional law refers to:",
+  "options": [
+   "Suspension of certain rights during emergency",
+   "Pre-constitutional laws becoming void after Constitution",
+   "Laws becoming temporarily unenforceable due to fundamental rights violation",
+   "Power of judicial review"
+  ],
+  "correct": 2,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "The doctrine holds that laws inconsistent with fundamental rights are not invalid but merely unenforceable ('eclipsed') until the inconsistency is removed.",
+  "audience": "adult"
+ },
+ {
+  "question": "What was the subject matter of the landmark case Vishaka v. State of Rajasthan?",
+  "options": [
+   "Right to Education",
+   "Sexual harassment at workplace",
+   "Environmental protection",
+   "Death penalty"
+  ],
+  "correct": 1,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "This case led to the formulation of Vishaka Guidelines concerning sexual harassment at workplace until legislation was enacted in 2013.",
+  "audience": "adult"
+ },
+ {
+  "question": "Which of these is an example of 'residuary powers' under the Indian Constitution?",
+  "options": [
+   "Defense",
+   "Railways",
+   "Foreign affairs",
+   "Cyber laws"
+  ],
+  "correct": 3,
+  "category": "Parliament",
+  "difficulty": "hard",
+  "explanation": "Cyber laws fall under residuary powers of the Union (Article 248) as they were not specifically mentioned in any of the three lists when the Constitution was framed.",
+  "audience": "adult"
+ },
+ {
+  "question": "The 'Collegium System' for appointment of judges was established through:",
+  "options": [
+   "Constitutional amendment",
+   "Parliamentary legislation",
+   "Supreme Court judgment",
+   "Presidential order"
+  ],
+  "correct": 2,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "The Collegium System was established through the Three Judges Cases, a series of Supreme Court judgments between 1981 and 1998.",
+  "audience": "adult"
+ },
+ {
+  "question": "How many colors are in the Indian national flag?",
+  "options": [
+   "Two",
+   "Three",
+   "Four",
+   "Five"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "The Indian flag has three colors: saffron (orange) at the top, white in the middle, and green at the bottom. The blue Ashoka Chakra (wheel) is in the center.",
+  "audience": "child"
+ },
+ {
+  "question": "What is the name of the special beginning part of our Constitution?",
+  "options": [
+   "Introduction",
+   "Preamble",
+   "Foreword",
+   "Preface"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "The Preamble is like a promise that starts with 'We, the People of India' and tells us the important values of our Constitution.",
+  "audience": "child"
+ },
+ {
+  "question": "Which of these is NOT a Fundamental Right in the Indian Constitution?",
+  "options": [
+   "Right to Freedom",
+   "Right to Education",
+   "Right to Free Housing",
+   "Right to Equality"
+  ],
+  "correct": 2,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "While education (up to age 14) is a Fundamental Right, free housing is not listed as a Fundamental Right in our Constitution.",
+  "audience": "child"
+ },
+ {
+  "question": "Which animal appears in the center of our national emblem?",
+  "options": [
+   "Tiger",
+   "Lion",
+   "Elephant",
+   "Peacock"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "The National Emblem of India shows four lions standing back-to-back, taken from the Lion Capital of Ashoka at Sarnath.",
+  "audience": "child"
+ },
+ {
+  "question": "The Indian Constitution says that no one should be treated badly because of their:",
+  "options": [
+   "Height",
+   "Religion",
+   "Favorite color",
+   "Handwriting"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "easy",
+  "explanation": "Article 15 of our Constitution says that no one should face discrimination based on religion, race, caste, gender, or place of birth.",
+  "audience": "child"
+ },
+ {
+  "question": "Who is called the Father of the Indian Constitution?",
+  "options": [
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru",
+   "Dr. B.R. Ambedkar",
+   "Sardar Patel"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "Dr. B.R. Ambedkar was the Chairman of the Constitution Drafting Committee and played a key role in writing our Constitution.",
+  "audience": "child"
+ },
+ {
+  "question": "What does the wheel in the center of our flag represent?",
+  "options": [
+   "A toy wheel",
+   "The wheel on a car",
+   "The Ashoka Chakra (wheel of law)",
+   "A spinning wheel"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "easy",
+  "explanation": "The blue wheel in the center is called the Ashoka Chakra. It represents dharma (righteousness) and the law of truth and virtue.",
+  "audience": "child"
+ },
+ {
+  "question": "Which article of the Constitution gives children the right to free education?",
+  "options": [
+   "Article 14",
+   "Article 21A",
+   "Article 32",
+   "Article 51"
+  ],
+  "correct": 1,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Article 21A gives all children between ages 6-14 the right to free and compulsory education.",
+  "audience": "child"
+ },
+ {
+  "question": "What special right protects children under 14 years from working in factories?",
+  "options": [
+   "Right to Education",
+   "Right to Freedom",
+   "Right against Exploitation",
+   "Right to Equality"
+  ],
+  "correct": 2,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Article 24 under 'Right against Exploitation' prohibits employment of children below 14 years in factories or mines or other hazardous employment.",
+  "audience": "child"
+ },
+ {
+  "question": "On which date did the Indian Constitution come into effect?",
+  "options": [
+   "August 15, 1947",
+   "January 26, 1950",
+   "October 2, 1950",
+   "November 26, 1949"
+  ],
+  "correct": 1,
+  "category": "Constitution Basics",
+  "difficulty": "medium",
+  "explanation": "The Constitution of India came into effect on January 26, 1950, which is celebrated as Republic Day in India.",
+  "audience": "child"
+ },
+ {
+  "question": "Which part of the Indian Constitution contains Fundamental Rights?",
+  "options": [
+   "Part I",
+   "Part II",
+   "Part III",
+   "Part IV"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "medium",
+  "explanation": "Part III of the Indian Constitution (Articles 12-35) contains the Fundamental Rights that are guaranteed to all citizens.",
+  "audience": "teen"
+ },
+ {
+  "question": "When was the Constitution of India adopted by the Constituent Assembly?",
+  "options": [
+   "August 15, 1947",
+   "January 26, 1950",
+   "November 26, 1949",
+   "October 2, 1948"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "medium",
+  "explanation": "The Constitution was adopted on November 26, 1949, though it came into effect on January 26, 1950, which is celebrated as Republic Day.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which of these words was NOT added to the Preamble by the 42nd Amendment in 1976?",
+  "options": [
+   "Socialist",
+   "Secular",
+   "Sovereign",
+   "Democratic"
+  ],
+  "correct": 2,
+  "category": "Amendments",
+  "difficulty": "hard",
+  "explanation": "The words 'Socialist' and 'Secular' were added in 1976, while 'Sovereign' and 'Democratic' were already in the original Preamble of 1949.",
+  "audience": "teen"
+ },
+ {
+  "question": "The principle of 'separation of powers' in the Indian Constitution divides the government into which three parts?",
+  "options": [
+   "Executive, Legislature, and Judiciary",
+   "Central, State, and Local",
+   "President, Prime Minister, and Chief Justice",
+   "Parliament, Cabinet, and Supreme Court"
+  ],
+  "correct": 0,
+  "category": "Parliament",
+  "difficulty": "medium",
+  "explanation": "The Constitution divides government powers between the Executive (which implements laws), Legislature (which makes laws), and Judiciary (which interprets laws).",
+  "audience": "teen"
+ },
+ {
+  "question": "Under which article does the Indian Constitution abolish untouchability?",
+  "options": [
+   "Article 14",
+   "Article 15",
+   "Article 17",
+   "Article 21"
+  ],
+  "correct": 2,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Article 17 of the Constitution abolishes the practice of untouchability in any form, making it a punishable offense.",
+  "audience": "teen"
+ },
+ {
+  "question": "How many Fundamental Rights were originally in the Indian Constitution?",
+  "options": [
+   "Five",
+   "Six",
+   "Seven",
+   "Eight"
+  ],
+  "correct": 2,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "The Constitution originally provided seven Fundamental Rights. The Right to Property was removed from the list by the 44th Amendment in 1978.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which Article guarantees the 'Right to Equality before law'?",
+  "options": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 25"
+  ],
+  "correct": 0,
+  "category": "Fundamental Rights",
+  "difficulty": "medium",
+  "explanation": "Article 14 guarantees equality before law and equal protection of laws to all persons in India.",
+  "audience": "teen"
+ },
+ {
+  "question": "What is the minimum age to vote in Indian elections as per the Constitution?",
+  "options": [
+   "16 years",
+   "18 years",
+   "21 years",
+   "25 years"
+  ],
+  "correct": 1,
+  "category": "Parliament",
+  "difficulty": "medium",
+  "explanation": "The 61st Constitutional Amendment reduced the voting age from 21 to 18 years in 1989, making all citizens aged 18 and above eligible to vote.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which of these is a feature of the Federal system in India?",
+  "options": [
+   "Single citizenship",
+   "Written Constitution",
+   "Flexible Constitution",
+   "Parliamentary form of government"
+  ],
+  "correct": 1,
+  "category": "Parliament",
+  "difficulty": "medium",
+  "explanation": "A written Constitution is a key feature of federalism in India, clearly defining the powers of the central and state governments.",
+  "audience": "teen"
+ },
+ {
+  "question": "Who was the first woman to be elected as the President of India?",
+  "options": [
+   "Indira Gandhi",
+   "Sarojini Naidu",
+   "Pratibha Patil",
+   "Sonia Gandhi"
+  ],
+  "correct": 2,
+  "category": "Parliament",
+  "difficulty": "medium",
+  "explanation": "Pratibha Patil became the first woman President of India in 2007, serving until 2012.",
+  "audience": "teen"
+ },
+ {
+  "question": "Which of the following is NOT a feature of the Indian Constitution?",
+  "options": [
+   "Parliamentary form of government",
+   "Federal structure with unitary bias",
+   "Complete separation of powers",
+   "Independent judiciary"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "hard",
+  "explanation": "The Indian Constitution does not have complete separation of powers like the US. Instead, it has a partial overlap, especially between the legislature and executive in the parliamentary system.",
+  "audience": "adult"
+ },
+ {
+  "question": "The Right to Property was removed as a Fundamental Right by which amendment?",
+  "options": [
+   "42nd Amendment",
+   "44th Amendment",
+   "73rd Amendment",
+   "86th Amendment"
+  ],
+  "correct": 1,
+  "category": "Amendments",
+  "difficulty": "hard",
+  "explanation": "The 44th Amendment in 1978 removed the Right to Property from the list of Fundamental Rights and made it a Constitutional Right under Article 300A.",
+  "audience": "adult"
+ },
+ {
+  "question": "Which of these is NOT part of the 'basic structure doctrine' established by the Supreme Court?",
+  "options": [
+   "Secular character of the Constitution",
+   "Separation of powers",
+   "Parliamentary system",
+   "Presidential form of government"
+  ],
+  "correct": 3,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "The 'basic structure doctrine' includes federalism, secularism, separation of powers, and parliamentary (not presidential) system, which cannot be amended even by Parliament.",
+  "audience": "adult"
+ },
+ {
+  "question": "The concept of Directive Principles of State Policy in the Indian Constitution was inspired by which country's constitution?",
+  "options": [
+   "United States",
+   "United Kingdom",
+   "Ireland",
+   "Soviet Union"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "hard",
+  "explanation": "The Directive Principles of State Policy were inspired by the Irish Constitution, providing non-justiciable guidelines for state policy.",
+  "audience": "adult"
+ },
+ {
+  "question": "Under which article can the President of India declare a Financial Emergency?",
+  "options": [
+   "Article 352",
+   "Article 356",
+   "Article 360",
+   "Article 370"
+  ],
+  "correct": 2,
+  "category": "Emergency",
+  "difficulty": "hard",
+  "explanation": "Article 360 empowers the President to declare a Financial Emergency if the financial stability or credit of India is threatened.",
+  "audience": "adult"
+ },
+ {
+  "question": "In which famous case did the Supreme Court establish the 'basic structure doctrine'?",
+  "options": [
+   "Golaknath case (1967)",
+   "Kesavananda Bharati case (1973)",
+   "Minerva Mills case (1980)",
+   "Shah Bano case (1985)"
+  ],
+  "correct": 1,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "In the landmark Kesavananda Bharati case of 1973, the Supreme Court ruled that Parliament cannot amend the 'basic structure' of the Constitution.",
+  "audience": "adult"
+ },
+ {
+  "question": "Which Schedule of the Indian Constitution contains provisions for Panchayati Raj institutions?",
+  "options": [
+   "Seventh Schedule",
+   "Ninth Schedule",
+   "Eleventh Schedule",
+   "Twelfth Schedule"
+  ],
+  "correct": 2,
+  "category": "Constitution Basics",
+  "difficulty": "hard",
+  "explanation": "The Eleventh Schedule, added by the 73rd Amendment in 1992, lists 29 subjects that can be devolved to Panchayats (village governing bodies).",
+  "audience": "adult"
+ },
+ {
+  "question": "Which landmark judgment of the Supreme Court established the 'right to privacy' as a fundamental right?",
+  "options": [
+   "Shayara Bano vs Union of India",
+   "Justice K.S. Puttaswamy vs Union of India",
+   "Navtej Singh Johar vs Union of India",
+   "Indian Young Lawyers Association vs State of Kerala"
+  ],
+  "correct": 1,
+  "category": "Judiciary",
+  "difficulty": "hard",
+  "explanation": "In Justice K.S. Puttaswamy vs Union of India (2017), the Supreme Court unanimously declared right to privacy as a fundamental right under Article 21.",
+  "audience": "adult"
+ },
+ {
+  "question": "Which constitutional amendment reduced the voting age from 21 to 18 years?",
+  "options": [
+   "42nd Amendment",
+   "61st Amendment",
+   "73rd Amendment",
+   "86th Amendment"
+  ],
+  "correct": 1,
+  "category": "Amendments",
+  "difficulty": "hard",
+  "explanation": "The 61st Constitutional Amendment Act of 1989 reduced the voting age from 21 to 18 years, increasing youth participation in the democratic process.",
+  "audience": "adult"
+ },
+ {
+  "question": "The Anti-defection law was added to the Constitution by which amendment?",
+  "options": [
+   "42nd Amendment",
+   "52nd Amendment",
+   "73rd Amendment",
+   "91st Amendment"
+  ],
+  "correct": 1,
+  "category": "Amendments",
+  "difficulty": "hard",
+  "explanation": "The 52nd Amendment in 1985 added the Tenth Schedule to the Constitution, containing provisions of disqualification on grounds of defection.",
+  "audience": "adult"
+ }
+]
