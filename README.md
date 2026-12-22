@@ -1,6 +1,6 @@
 # Smart Constitution
 
-A gamified platform to learn the Constitution of India (React, FastAPI, MongoDB, Groq).
+A educational platform to learn the Constitution of India (React, FastAPI, MongoDB, Groq).
 
 ## Prerequisites
 Node.js with npm, Python 3, MongoDB (local, Docker or Atlas), a Groq API key.
