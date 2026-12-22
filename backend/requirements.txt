@@ -11,3 +11,5 @@ groq
 pymupdf
 bcrypt
 python-jose[cryptography]
+transformers
+torch
